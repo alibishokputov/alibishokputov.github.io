@@ -1,6 +1,6 @@
 # Alibi Shokputov - Academic Website
 
-Personal academic website for the 2025–2026 job market.
+Personal academic website for the 2026–2027 job market.
 Deployed via **GitHub Pages** from the repository root.
 
 ## Live URL
@@ -25,14 +25,13 @@ Deployed via **GitHub Pages** from the repository root.
 
 ```
 /
-├── index.html              # Home: bio, dissertation, education, awards
-├── research.html           # Dissertation essays, papers, presentations, applied work
+├── index.html              # Home: bio, current roles, dissertation, news
+├── research.html           # Dissertation, papers, reports, applied work, presentations
 ├── teaching.html           # Courses
-├── cv.html                 # Embedded CV + download
+├── cv.html                 # Education, awards, references, embedded CV + download
 ├── styles.css              # All styles
 ├── CV_Alibi_Shokputov.pdf  # CV (linked from Home and CV pages)
 ├── References_Alibi_Shokputov.pdf  # Referee contact sheet (linked from Home and CV pages)
-├── Teaching_Statement_Alibi_Shokputov.pdf  # Linked from Teaching page
 ├── photos/alibi-shokputov.jpeg
 └── README.md
 ```
@@ -45,7 +44,7 @@ Each page is plain HTML. The header and footer are repeated in all four files, s
 
 ### Update the CV PDF
 
-Replace `CV_Alibi_Shokputov.pdf` with the new file (keep the same filename), then commit and push. The download button and inline viewer will automatically use the new file.
+Replace `CV_Alibi_Shokputov.pdf` with the new file (keep the same filename), then commit and push. The download button and inline viewer will automatically use the new file. Then update the matching text on the pages: education and awards in `cv.html`, papers and projects in `research.html`, courses in `teaching.html` and the dissertation title in both `index.html` and `research.html`.
 
 ### Add a new publication
 
@@ -68,7 +67,7 @@ The PDF embed requires a server (browsers block inline PDF from `file://` on som
 
 ## Technical notes
 
-- No framework, no build step, no dependencies beyond two Google Fonts families loaded from CDN.
+- No framework, no build step, no dependencies. Text uses the visitor's system sans-serif font, so nothing is loaded from a CDN.
 - Responsive: tested at 375 px (mobile), 768 px (tablet), 1200 px (desktop).
 - Accessible: semantic HTML5 landmarks, ARIA labels on interactive elements, sufficient color contrast (accent `#1d4e89` on white passes WCAG AA).
-- SEO: `<title>`, `<meta name="description">`, and Open Graph tags are set in `<head>`. Update the `og:url` value in `index.html` once you know the final GitHub Pages URL.
+- SEO: `<title>`, `<meta name="description">` and Open Graph tags are set in `<head>`. Update the `og:url` value in `index.html` once you know the final GitHub Pages URL.
